@@ -51,12 +51,10 @@ def errors_test() -> None:
     except GardenError as e:
         print(f"Caught GardenError: {e}")
 
-    print()
-
-    print('All custom error types work correctly!')
-
 
 if __name__ == "__main__":
     print('=== Custom Garden Errors Demo ===')
     print()
     errors_test()
+    print()
+    print('All custom error types work correctly!')

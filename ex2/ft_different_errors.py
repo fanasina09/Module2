@@ -30,9 +30,9 @@ def test_error_types() -> None:
             print(f"Caught TypeError: {e}")
         i = i + 1
 
-    print()
-    print("All error types tested successfully!")
-
 
 if __name__ == "__main__":
+    print("=== Garden Error Types Demo ===")
     test_error_types()
+    print()
+    print("All error types tested successfully!")
